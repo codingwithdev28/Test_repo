@@ -1,0 +1,53 @@
+package WebDriver_pack;
+
+import java.time.Duration;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.JavascriptExecutor;
+import org.openqa.selenium.Keys;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
+
+public class AmazonQA {
+
+	public static void main(String[] args) throws InterruptedException {
+		// TODO Auto-generated method stub
+		
+
+		WebDriver driver =  new ChromeDriver();
+		JavascriptExecutor js=(JavascriptExecutor)driver;
+		
+		
+		
+		driver.manage().window().maximize();
+		
+		WebDriverWait wait= new WebDriverWait(driver, Duration.ofSeconds(15));
+		
+		driver.get("https://www.amazon.in/");
+		
+		WebElement search=wait.until(ExpectedConditions.visibilityOfElementLocated(By.id("twotabsearchtextbox")));
+		
+
+		search.sendKeys("Painting");
+		search.sendKeys(Keys.ENTER);
+		
+
+		driver.findElement(By.xpath("//*[@id=\"p_36/dynamic-picker-4\"]/span/a/span")).click();
+		//driver.findElement(By.xpath("//*[@id=\"p_n_deal_type/26921224031\"]/span/a/span")).click();
+		/*driver.findElement(By.xpath("//*[@id=\"p_n_g-1003387763111/30466359031\"]/span/a/div/label/i")).click();
+		driver.findElement(By.xpath("//*[@id=\"p_123/13442622\"]/span/a/div/label/i")).click();
+		driver.findElement(By.xpath("//*[@id=\"p_123/5025403\"]/span/a/div/label/i")).click();
+		driver.findElement(By.xpath("//*[@id=\"p_n_g-1003242681111/28124642031\"]/span/a/div/label/i")).click();
+		*/
+		driver.findElement(By.id("a-autoid-633-announce")).click();
+		
+		
+        Thread.sleep(5000);
+		
+		driver.quit();
+	}
+
+}

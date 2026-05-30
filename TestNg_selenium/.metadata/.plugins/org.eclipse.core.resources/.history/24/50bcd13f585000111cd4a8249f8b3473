@@ -1,0 +1,26 @@
+package WebDriver_pack;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.Keys;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class Search_TiraBeauty {
+
+	public static void main(String[] args) throws InterruptedException {
+		// TODO Auto-generated method stub
+		
+WebDriver driver=new ChromeDriver();
+		
+		driver.get("https://www.tirabeauty.com/?utm_source=google&utm_medium=cpc&utm_campaign=Vib_HP_GGL_Search_Pur_New_TiraCore_Exact_140323&utm_content=146454269223&gad_source=1&gad_campaignid=19933316617&gbraid=0AAAAApF9nNE9UzPNvS71tLaRHVp210DyM&gclid=Cj0KCQjwiJvQBhCYARIsAMjts3LckKt7HZwtB5kbPg45ZYNKJJHpewVUlUoW4L3lTE168gMqY1TYGg4aAl9wEALw_wcB");
+		Thread.sleep(2000);
+		
+		driver.findElement(By.name("search")).click();
+		
+		driver.findElement(By.name("search")).sendKeys("EyeLiner");
+		driver.findElement(By.name("search")).sendKeys(Keys.ENTER);
+		
+
+	}
+
+}

@@ -1,0 +1,30 @@
+package WebDriver_pack;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class DemoQA {
+
+	public static void main(String[] args) throws InterruptedException {
+		// TODO Auto-generated method stub
+		
+		WebDriver driver =  new ChromeDriver();
+		
+		driver.get("https://demoqa.com/automation-practice-form");
+		
+		WebElement fname=driver.findElement(By.id("firstName"));
+		fname.click();
+		fname.sendKeys("Chirantan");
+		
+		driver.findElement(By.id("lastName")).sendKeys("Dev");
+		driver.findElement(By.id("userEmail")).sendKeys("chirantandeo003@gmail.com");
+		
+		Thread.sleep(3000);
+		driver.quit();
+
+
+	}
+
+}

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;Assignment_Day_9.odd_even_alternate&apos; to &apos;OEThread&apos;&#x0D;&#x0A;- Original project: &apos;Java_project&apos;&#x0D;&#x0A;- Original element: &apos;Assignment_Day_9.odd_even_alternate&apos;&#x0D;&#x0A;- Renamed element: &apos;Assignment_Day_9.OEThread&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;odd_even_alternate&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;Assignment_Day_9{odd_even_alternate.java[odd_even_alternate" matchStrategy="1" name="OEThread" qualified="false" references="true" similarDeclarations="false" stamp="1777638139738" textual="false" version="1.0"/>
+</session>

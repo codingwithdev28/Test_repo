@@ -1,0 +1,10 @@
+package WebDriver_pack;
+
+public class Search_TiraBeauty {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

@@ -1,0 +1,81 @@
+package WebDriver_pack;
+
+import java.time.Duration;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.Keys;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class testflipkart {
+
+			public static void main(String[] args) throws InterruptedException {
+
+				// Launch Chrome Browser
+				WebDriver driver = new ChromeDriver();
+
+				// Open Flipkart
+				driver.get("https://www.flipkart.com");
+
+				// Maximize window
+				driver.manage().window().maximize();
+
+				// Implicit wait
+				driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+
+				// Search product
+				WebElement searchBox = driver.findElement(By.name("q"));
+
+				searchBox.click();
+				searchBox.sendKeys("Laptop");
+				searchBox.sendKeys(Keys.ENTER);
+
+				Thread.sleep(3000);
+
+				// Verify product title displayed
+				WebElement product = driver.findElement(
+						By.xpath("(//div[contains(@class,'KzDlHZ')])[1]"));
+
+				if (product.isDisplayed()) {
+					System.out.println("Product title is displayed");
+				} else {
+					System.out.println("Product title is not displayed");
+				}
+
+				// Verify price displayed
+				WebElement price = driver.findElement(
+						By.xpath("(//div[contains(@class,'Nx9bqj')])[1]"));
+
+				if (price.isDisplayed()) {
+					System.out.println("Price is displayed");
+				} else {
+					System.out.println("Price is not displayed");
+				}
+
+				// Open first product
+				product.click();
+
+				Thread.sleep(4000);
+
+				// Handle new tab
+				for (String win : driver.getWindowHandles()) {
+					driver.switchTo().window(win);
+				}
+
+				// Verify Add to Cart button
+				WebElement addToCart = driver.findElement(
+						By.xpath("//button[contains(text(),'Add to cart')]"));
+
+				if (addToCart.isDisplayed()) {
+					System.out.println("Add to Cart button is visible");
+				} else {
+					System.out.println("Add to Cart button is not visible");
+				}
+
+				// Close browser
+				driver.quit();
+			}
+		}
+
+	

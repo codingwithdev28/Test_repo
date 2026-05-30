@@ -1,0 +1,50 @@
+package WebDriver_pack;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.support.ui.Select;
+
+public class DemoQA {
+
+	public static void main(String[] args) throws InterruptedException {
+		// TODO Auto-generated method stub
+		
+		WebDriver driver =  new ChromeDriver();
+		
+		driver.get("https://demoqa.com/automation-practice-form");
+		
+		WebElement fname=driver.findElement(By.id("firstName"));
+		fname.click();
+		fname.sendKeys("Chirantan");
+		
+		driver.findElement(By.id("lastName")).sendKeys("Dev");
+		driver.findElement(By.id("userEmail")).sendKeys("chirantandeo003@gmail.com");
+		driver.findElement(By.id("gender-radio-1")).click();
+		driver.findElement(By.id("userNumber")).sendKeys("9717938078");
+		
+		//How to select date of birth
+		driver.findElement(By.id("dateOfBirth")).click();
+		
+		WebElement yr=driver.findElement(By.className("react-datepicker__year-select"));
+		Select sl=new Select(yr);
+		sl.selectByIndex(103);
+		
+		WebElement mt=driver.findElement(By.xpath("//*[@id=\"dateOfBirth\"]/div[2]/div[2]/div/div/div/div/div[1]/div/div[1]/select"));
+		Select sl1=new Select(mt);
+		sl1.selectByValue("2");
+		
+		
+		
+		
+		
+		
+		Thread.sleep(5000);
+		
+		driver.quit();
+
+
+	}
+
+}

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;Zudio_store.Login_service&apos; to &apos;LoginService&apos;&#x0D;&#x0A;- Original project: &apos;Inventory Managmnet&apos;&#x0D;&#x0A;- Original element: &apos;Zudio_store.Login_service&apos;&#x0D;&#x0A;- Renamed element: &apos;Zudio_store.LoginService&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Login_service&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;Zudio_store{Login_service.java[Login_service" matchStrategy="1" name="LoginService" qualified="false" references="true" similarDeclarations="false" stamp="1778085735294" textual="false" version="1.0"/>
+</session>
